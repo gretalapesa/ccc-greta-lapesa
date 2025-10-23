@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>CC</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div id="container">
+    <div id="uptime-background"></div>
+    <div id="grid">
+      <!-- Contenitore per batteria -->
+      <div id="battery-container">
+        <img src="../assets/symbol/battery_symbol.svg" id="shape-battery">
+      </div>
+      
+      <!-- Contenitore per CPU Load -->
+      <div id="cpu-container">
+        <img src="../assets/symbol/cpu_load_symbol.svg" id="shape-cpu">
+      </div>
+      
+      <!-- Contenitore per RAM -->
+      <div id="ram-container">
+        <img src="../assets/symbol/ram_symbol.svg" id="shape-ram">
+      </div>
+      
+      <!-- Contenitore per CPU Thermometer -->
+      <div id="cpu-thermometer-container">
+        <img src="../assets/symbol/cpu_symbol.svg" id="shape-cpu-thermometer">
+      </div>
+      
+      <!-- Contenitore per Mouse Position -->
+      <div id="mouse-container">
+        <div id="mouse-pointer">●</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="col-2">
+    <div class="stat">+ Battery: <span id="battery">...</span>%</div>
+    <div class="stat">◇ CPU Load: <span id="cpu">...</span>%</div>
+    <div class="stat">× RAM Usage: <span id="ram">...</span>%</div>
+    <div class="stat">
+      ● Mouse Position: <span id="mouse-coords">--</span>
+    </div>
+    <div class="stat">☆ Uptime: <span id="uptime">00:00:00</span></div>
+    <div class="stat">
+      ○ CPU Thermometer: <span id="cpu-thermometer-label">0%</span>
+    </div>
+  </div>
+  </div>
+
+  <script src="render.js"></script>
+</body>
+
+</html>

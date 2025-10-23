@@ -1,0 +1,97 @@
+body {
+  -webkit-app-region: drag;
+  font-family: monospace;
+  font-size: 12px;
+  display: flex;
+  background: rgba(162, 204, 64, 0.20);
+  color: rgb(0, 0, 0);
+  padding: 0;
+  margin: 0;
+}
+
+
+#uptime-background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(162, 204, 64, 0.05);
+  transition: background-color 10s ease;
+  z-index: 1;
+}
+
+/* griglia totale */
+#grid {
+  position: relative;   
+  width: 500px;
+  height: 500px;
+  display: flex;
+  flex-wrap: wrap;  
+  z-index: 5;
+}
+
+/* Quadratini griglia */
+.cell {
+  position: absolute;
+  margin: 27px;
+  width: 5px;
+  height: 5px;
+  background: #000000;
+  z-index: 10;
+}
+
+.col-2 {
+  margin-left: 27px;
+  margin-top: 16px;
+  height: 90px;
+  padding: 10px;
+} 
+
+/* Contenitore per batteria */
+#battery-container {
+  position: absolute;  
+  left: 52.5px;   
+  top: 77.5px;    
+}
+
+/* Contenitore per CPU Load */
+#cpu-container {
+  position: absolute;  
+  left: 156px;  
+  top: 32px;   
+}
+
+/* Contenitore per RAM */
+#ram-container {
+  position: absolute;  
+  left: 135px;  
+  top: 285px;  
+}
+
+/* Contenitore per CPU Thermometer */
+#cpu-thermometer-container {
+  position: absolute;  
+  left: 366px;  
+  top: 216px;   
+}
+
+#mouse-container {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 500px;
+  height: 500px;
+  margin-top: 27px;
+  margin-left: 27px;
+  pointer-events: none;
+  z-index: 20;
+}
+
+#mouse-pointer {
+  position: absolute;
+  font-size: 20px;
+  color: #A2CC40;
+  font-weight: bold;
+  transition: all 0.1s ease-in-out ;
+  transform: translate(-50%, -50%);
+  text-shadow: 0 0 5px rgba(162, 204, 64, 0.5);
+}
