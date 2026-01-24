@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>CC</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="you">
+        <div id="you-grid"></div>
+      </div>
+      <div id="friend">
+        <div id="friend-grid"></div>
+      </div>
+    </div>
+    <div class="wrap-absolute">
+      <div id="giocatore1">
+          <div id="you-name">You</div>
+          <div id="you-coords">...</div>
+      </div>
+      <div id="giocatore2">
+        <div id="friend-name">Friend</div>
+        <div id="friend-coords">...</div>
+      </div>
+    </div>
+
+    <div style="display: none;">
+      <span id="batteria"></span>
+      <span id="cpu"></span>
+      <span id="ram"></span>
+      <span id="mouse-coords"></span>
+      <span id="uptime"></span>
+      <span id="cpu-thermometer-label"></span>
+      <span id="time"></span>
+    </div>
+
+    <div id="game-over-overlay" class="game-over-overlay">
+      <div id="end-screen-container" class="end-screen-container">
+        <!-- Gli SVG -->
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="render.js"></script>
+    <script src="db.js"></script>
+  </body>
+</html>

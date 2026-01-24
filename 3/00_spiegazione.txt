@@ -1,0 +1,7 @@
+CPU royal 
+
+Abbiamo sviluppato CPU Royale partendo dall’idea di trasformare le prestazioni dei computer in una sfida diretta tra due giocatori. Dopo una fase di brainstorming, ci siamo ispirate al concetto di Tetris, immaginando un gioco in cui chi ha il computer meno performante perde.
+
+Ogni giocatore è collegato al proprio dispositivo, e in tempo reale il sistema rileva l’attività della CPU per tradurla visivamente in una griglia che si riempie progressivamente. Più la CPU è impegnata, più la griglia si completa. Quando uno dei due giocatori raggiunge un utilizzo elevato della CPU, il gioco si blocca e viene mostrata un’animazione finale che decreta il vincitore.
+
+Per la parte visiva abbiamo realizzato un set di simboli SVG utilizzati per riempire la griglia, rendendo visibile la relazione diretta tra il comportamento della macchina e l’evoluzione del gioco.
